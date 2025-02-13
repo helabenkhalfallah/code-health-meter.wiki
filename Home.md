@@ -35,5 +35,5 @@ This project is licensed under the **MIT License** 📄. See the [LICENSE](https
 
 ---
 
-### 💬 Need Help?
+## 💬 Need Help?
 Have questions or need assistance? Feel free to open an [issue](https://github.com/helabenkhalfallah/code-health-meter/issues) or start a discussion in our community! 🚀
